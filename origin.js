@@ -48,6 +48,7 @@ class Vehicle {
     constructor (type, make, model, year = 2025, mileage = 0) {
         this.type = type;
         this.make = make;
+        this.model = model;
         this.year = year;
         this.mileage = mileage;
     }
